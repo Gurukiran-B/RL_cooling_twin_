@@ -1,6 +1,6 @@
 PYTHON ?= python
 
-.PHONY: setup test evaluate dashboard
+.PHONY: setup test evaluate dashboard figures
 
 setup:
 	$(PYTHON) -m pip install --upgrade pip
@@ -14,3 +14,6 @@ evaluate:
 
 dashboard:
 	$(PYTHON) -m streamlit run visualization/dashboard.py
+
+figures:
+	$(PYTHON) scripts/make_figures.py
