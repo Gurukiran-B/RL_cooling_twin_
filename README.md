@@ -1,6 +1,3 @@
-Done — I removed the guide name from the **Team** section. Here is the complete `README.md` ready to paste:
-
-````markdown
 ---
 title: Carbon-Aware Cooling Digital Twin
 colorFrom: gray
