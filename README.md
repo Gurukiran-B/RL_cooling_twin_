@@ -13,8 +13,7 @@ pinned: false
 
 A PPO reinforcement-learning controller for pump and fan speed that accounts for energy, temperature, and the grid's carbon intensity, trained in a simulated digital-twin model.
 
-<!-- Uncomment and add your URL after deploying on Streamlit Community Cloud -->
-<!-- **Live Demo:** [Interactive Dashboard on Streamlit Cloud](https://your-app-name.streamlit.app) -->
+**Live Demo:** [Interactive Dashboard on Streamlit Cloud](https://rlcoolingtwin-wlgimbohbdmzuu4wjtd6t5.streamlit.app/)
 
 <!-- ![Dashboard screenshot](docs/dashboard.png) -->
 
