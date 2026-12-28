@@ -1,0 +1,36 @@
+machine:
+  name: "Lab Cooling Unit"
+  max_temp: 90.0
+  safe_temp: 60.0
+  initial_temp: 75.0
+  ambient_temp: 25.0
+  heat_gen_watts: 450.0
+  ambient_loss_coeff: 4.0
+  thermal_capacity: 1200.0
+  base_power_kw: 0.45
+
+cooling:
+  pump_max_cooling: 500.0
+  fan_max_cooling: 300.0
+  pump_max_power_kw: 0.15
+  fan_max_power_kw: 0.10
+
+carbon:
+  grid_type: "india"
+
+rl:
+  alpha: 0.5
+  beta: 0.4
+  gamma: 0.1
+  total_timesteps: 50000
+  learning_rate: 0.0005
+  clip_range: 0.1
+  gamma_discount: 0.98
+  batch_size: 64
+
+workload:
+  profile: constant        # constant | cyclic
+  idle_w: 150
+  active_w: 600
+  duty: 0.5
+  period_steps: [200, 400]

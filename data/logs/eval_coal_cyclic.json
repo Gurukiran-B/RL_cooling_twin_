@@ -1,0 +1,700 @@
+{
+    "metadata": {
+        "grid": "coal",
+        "workload": "cyclic",
+        "emission_factor_kg_per_kwh": 1.1,
+        "nominal_heat_load_w": 450.0,
+        "episode_steps": 1000,
+        "scenarios": [
+            "seed_0",
+            "seed_1",
+            "seed_2",
+            "seed_3",
+            "seed_4"
+        ],
+        "physical_parameters_assumed": true,
+        "disclaimer": "All physical parameters are assumed engineering models and not measured from real hardware."
+    },
+    "controllers": {
+        "Fixed-Full": {
+            "scenarios": {
+                "seed_0": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.19444444444444442,
+                        "pumpfan_energy_kwh": 0.06944444444444445,
+                        "total_co2_kg": 0.2138888888888889,
+                        "pumpfan_co2_kg": 0.0763888888888889,
+                        "avg_temp": 26.894000524090202,
+                        "max_temp": 74.29166666666667,
+                        "temp_std": 7.597233637502386,
+                        "pct_time_within_band": 1.5,
+                        "overheat_steps": 14,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.09722222222222221,
+                        "pumpfan_energy_kwh": 0.034722222222222224,
+                        "total_co2_kg": 0.10694444444444445,
+                        "pumpfan_co2_kg": 0.03819444444444445,
+                        "avg_temp": 25.0,
+                        "max_temp": 25.0,
+                        "temp_std": 0.0,
+                        "pct_time_within_band": 0.0,
+                        "overheat_steps": 0,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_1": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.19444444444444442,
+                        "pumpfan_energy_kwh": 0.06944444444444445,
+                        "total_co2_kg": 0.2138888888888889,
+                        "pumpfan_co2_kg": 0.0763888888888889,
+                        "avg_temp": 26.894000524090202,
+                        "max_temp": 74.29166666666667,
+                        "temp_std": 7.597233637502386,
+                        "pct_time_within_band": 1.5,
+                        "overheat_steps": 14,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.09722222222222221,
+                        "pumpfan_energy_kwh": 0.034722222222222224,
+                        "total_co2_kg": 0.10694444444444445,
+                        "pumpfan_co2_kg": 0.03819444444444445,
+                        "avg_temp": 25.0,
+                        "max_temp": 25.0,
+                        "temp_std": 0.0,
+                        "pct_time_within_band": 0.0,
+                        "overheat_steps": 0,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_2": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.19444444444444442,
+                        "pumpfan_energy_kwh": 0.06944444444444445,
+                        "total_co2_kg": 0.2138888888888889,
+                        "pumpfan_co2_kg": 0.0763888888888889,
+                        "avg_temp": 28.704831087048543,
+                        "max_temp": 74.66666666666667,
+                        "temp_std": 10.776233059235977,
+                        "pct_time_within_band": 3.5000000000000004,
+                        "overheat_steps": 31,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.09722222222222221,
+                        "pumpfan_energy_kwh": 0.034722222222222224,
+                        "total_co2_kg": 0.10694444444444445,
+                        "pumpfan_co2_kg": 0.03819444444444445,
+                        "avg_temp": 25.0,
+                        "max_temp": 25.0,
+                        "temp_std": 0.0,
+                        "pct_time_within_band": 0.0,
+                        "overheat_steps": 0,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_3": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.19444444444444442,
+                        "pumpfan_energy_kwh": 0.06944444444444445,
+                        "total_co2_kg": 0.2138888888888889,
+                        "pumpfan_co2_kg": 0.0763888888888889,
+                        "avg_temp": 29.38076510931438,
+                        "max_temp": 74.66666666666667,
+                        "temp_std": 11.085810202461483,
+                        "pct_time_within_band": 3.5000000000000004,
+                        "overheat_steps": 31,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.09722222222222221,
+                        "pumpfan_energy_kwh": 0.034722222222222224,
+                        "total_co2_kg": 0.10694444444444445,
+                        "pumpfan_co2_kg": 0.03819444444444445,
+                        "avg_temp": 25.0,
+                        "max_temp": 25.0,
+                        "temp_std": 0.0,
+                        "pct_time_within_band": 0.0,
+                        "overheat_steps": 0,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_4": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.19444444444444442,
+                        "pumpfan_energy_kwh": 0.06944444444444445,
+                        "total_co2_kg": 0.2138888888888889,
+                        "pumpfan_co2_kg": 0.0763888888888889,
+                        "avg_temp": 28.531242271756803,
+                        "max_temp": 74.29166666666667,
+                        "temp_std": 9.271612979919679,
+                        "pct_time_within_band": 2.8000000000000003,
+                        "overheat_steps": 14,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.09722222222222221,
+                        "pumpfan_energy_kwh": 0.034722222222222224,
+                        "total_co2_kg": 0.10694444444444445,
+                        "pumpfan_co2_kg": 0.03819444444444445,
+                        "avg_temp": 25.0,
+                        "max_temp": 25.0,
+                        "temp_std": 0.0,
+                        "pct_time_within_band": 0.0,
+                        "overheat_steps": 0,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                }
+            },
+            "full_mean": {
+                "total_energy_kwh": 0.19444444444444442,
+                "pumpfan_energy_kwh": 0.06944444444444445,
+                "total_co2_kg": 0.21388888888888893,
+                "pumpfan_co2_kg": 0.0763888888888889,
+                "avg_temp": 28.080967903260028,
+                "max_temp": 74.44166666666668,
+                "temp_std": 9.265624703324383,
+                "pct_time_within_band": 2.56,
+                "overheat_steps": 20.8,
+                "terminated_early": 0.0,
+                "steps_completed": 1000.0
+            },
+            "ss_mean": {
+                "total_energy_kwh": 0.09722222222222221,
+                "pumpfan_energy_kwh": 0.034722222222222224,
+                "total_co2_kg": 0.10694444444444447,
+                "pumpfan_co2_kg": 0.03819444444444445,
+                "avg_temp": 25.0,
+                "max_temp": 25.0,
+                "temp_std": 0.0,
+                "pct_time_within_band": 0.0,
+                "overheat_steps": 0.0,
+                "steps_completed": 500.0
+            },
+            "all_sanity_passed": true
+        },
+        "PID": {
+            "scenarios": {
+                "seed_0": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.13450747207055258,
+                        "pumpfan_energy_kwh": 0.009507472070552575,
+                        "total_co2_kg": 0.14795821927760786,
+                        "pumpfan_co2_kg": 0.010458219277607834,
+                        "avg_temp": 60.56752463395873,
+                        "max_temp": 74.51208334167798,
+                        "temp_std": 6.16239838986456,
+                        "pct_time_within_band": 45.0,
+                        "overheat_steps": 291,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.06808734251216049,
+                        "pumpfan_energy_kwh": 0.005587342512160495,
+                        "total_co2_kg": 0.07489607676337655,
+                        "pumpfan_co2_kg": 0.006146076763376545,
+                        "avg_temp": 61.83978108495418,
+                        "max_temp": 71.76623240901482,
+                        "temp_std": 6.920839831604177,
+                        "pct_time_within_band": 32.4,
+                        "overheat_steps": 204,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_1": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.1337136538669799,
+                        "pumpfan_energy_kwh": 0.0087136538669799,
+                        "total_co2_kg": 0.1470850192536779,
+                        "pumpfan_co2_kg": 0.00958501925367789,
+                        "avg_temp": 59.981631042675815,
+                        "max_temp": 74.51208334167798,
+                        "temp_std": 5.875689735908891,
+                        "pct_time_within_band": 39.5,
+                        "overheat_steps": 272,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.06779944363455365,
+                        "pumpfan_energy_kwh": 0.00529944363455364,
+                        "total_co2_kg": 0.074579387998009,
+                        "pumpfan_co2_kg": 0.0058293879980090045,
+                        "avg_temp": 59.74872668965159,
+                        "max_temp": 69.67510093613396,
+                        "temp_std": 6.302674444092442,
+                        "pct_time_within_band": 28.000000000000004,
+                        "overheat_steps": 146,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_2": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.13579067484788035,
+                        "pumpfan_energy_kwh": 0.010790674847880337,
+                        "total_co2_kg": 0.1493697423326684,
+                        "pumpfan_co2_kg": 0.011869742332668371,
+                        "avg_temp": 59.653281235354406,
+                        "max_temp": 74.88708334167798,
+                        "temp_std": 6.799696181622152,
+                        "pct_time_within_band": 33.2,
+                        "overheat_steps": 264,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.06620228499452199,
+                        "pumpfan_energy_kwh": 0.00370228499452199,
+                        "total_co2_kg": 0.0728225134939742,
+                        "pumpfan_co2_kg": 0.0040725134939741895,
+                        "avg_temp": 58.38274401386747,
+                        "max_temp": 71.71410864642257,
+                        "temp_std": 6.358932802353166,
+                        "pct_time_within_band": 31.6,
+                        "overheat_steps": 102,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_3": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.136967028813586,
+                        "pumpfan_energy_kwh": 0.011967028813585995,
+                        "total_co2_kg": 0.1506637316949446,
+                        "pumpfan_co2_kg": 0.013163731694944595,
+                        "avg_temp": 59.92045110406944,
+                        "max_temp": 74.88708334167798,
+                        "temp_std": 6.704317675313222,
+                        "pct_time_within_band": 36.0,
+                        "overheat_steps": 264,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.06672914979237841,
+                        "pumpfan_energy_kwh": 0.004229149792378416,
+                        "total_co2_kg": 0.07340206477161626,
+                        "pumpfan_co2_kg": 0.004652064771616258,
+                        "avg_temp": 58.4601593454248,
+                        "max_temp": 71.57869481855383,
+                        "temp_std": 6.359861240922448,
+                        "pct_time_within_band": 31.6,
+                        "overheat_steps": 101,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_4": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.13602177454114237,
+                        "pumpfan_energy_kwh": 0.011021774541142372,
+                        "total_co2_kg": 0.14962395199525663,
+                        "pumpfan_co2_kg": 0.01212395199525661,
+                        "avg_temp": 59.97296319338476,
+                        "max_temp": 74.51208334167798,
+                        "temp_std": 6.269948290480748,
+                        "pct_time_within_band": 38.7,
+                        "overheat_steps": 262,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.06721639913592081,
+                        "pumpfan_energy_kwh": 0.004716399135920813,
+                        "total_co2_kg": 0.0739380390495129,
+                        "pumpfan_co2_kg": 0.005188039049512895,
+                        "avg_temp": 58.71730520984454,
+                        "max_temp": 71.14457477170576,
+                        "temp_std": 6.227006419707728,
+                        "pct_time_within_band": 34.4,
+                        "overheat_steps": 99,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                }
+            },
+            "full_mean": {
+                "total_energy_kwh": 0.13540012082802824,
+                "pumpfan_energy_kwh": 0.010400120828028235,
+                "total_co2_kg": 0.14894013291083108,
+                "pumpfan_co2_kg": 0.01144013291083106,
+                "avg_temp": 60.01917024188863,
+                "max_temp": 74.66208334167797,
+                "temp_std": 6.362410054637914,
+                "pct_time_within_band": 38.48,
+                "overheat_steps": 270.6,
+                "terminated_early": 0.0,
+                "steps_completed": 1000.0
+            },
+            "ss_mean": {
+                "total_energy_kwh": 0.06720692401390707,
+                "pumpfan_energy_kwh": 0.004706924013907071,
+                "total_co2_kg": 0.0739276164152978,
+                "pumpfan_co2_kg": 0.005177616415297778,
+                "avg_temp": 59.42974326874852,
+                "max_temp": 71.17574231636618,
+                "temp_std": 6.433862947735993,
+                "pct_time_within_band": 31.6,
+                "overheat_steps": 130.4,
+                "steps_completed": 500.0
+            },
+            "all_sanity_passed": true
+        },
+        "PID-AW": {
+            "scenarios": {
+                "seed_0": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.13382209989829236,
+                        "pumpfan_energy_kwh": 0.008822099898292345,
+                        "total_co2_kg": 0.14720430988812158,
+                        "pumpfan_co2_kg": 0.009704309888121581,
+                        "avg_temp": 59.461281624118904,
+                        "max_temp": 74.51208334167798,
+                        "temp_std": 4.7120573176764875,
+                        "pct_time_within_band": 60.8,
+                        "overheat_steps": 146,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.06745628046395244,
+                        "pumpfan_energy_kwh": 0.004956280463952444,
+                        "total_co2_kg": 0.07420190851034769,
+                        "pumpfan_co2_kg": 0.005451908510347689,
+                        "avg_temp": 59.73690746926369,
+                        "max_temp": 65.47233890162299,
+                        "temp_std": 4.5684440792406535,
+                        "pct_time_within_band": 61.6,
+                        "overheat_steps": 70,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_1": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.13305347301471995,
+                        "pumpfan_energy_kwh": 0.008053473014719948,
+                        "total_co2_kg": 0.14635882031619196,
+                        "pumpfan_co2_kg": 0.008858820316191944,
+                        "avg_temp": 59.087968595115434,
+                        "max_temp": 74.51208334167798,
+                        "temp_std": 4.85063332483883,
+                        "pct_time_within_band": 55.60000000000001,
+                        "overheat_steps": 114,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.06705203534706529,
+                        "pumpfan_energy_kwh": 0.004552035347065288,
+                        "total_co2_kg": 0.07375723888177182,
+                        "pumpfan_co2_kg": 0.005007238881771818,
+                        "avg_temp": 58.429614528318965,
+                        "max_temp": 65.1233277869996,
+                        "temp_std": 4.7239901039435725,
+                        "pct_time_within_band": 52.0,
+                        "overheat_steps": 28,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_2": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.13476517123440285,
+                        "pumpfan_energy_kwh": 0.009765171234402834,
+                        "total_co2_kg": 0.14824168835784313,
+                        "pumpfan_co2_kg": 0.010741688357843117,
+                        "avg_temp": 58.560980951321476,
+                        "max_temp": 74.88708334167798,
+                        "temp_std": 5.306368136056527,
+                        "pct_time_within_band": 49.6,
+                        "overheat_steps": 124,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.06569689256994009,
+                        "pumpfan_energy_kwh": 0.0031968925699400823,
+                        "total_co2_kg": 0.0722665818269341,
+                        "pumpfan_co2_kg": 0.003516581826934091,
+                        "avg_temp": 57.377129894734985,
+                        "max_temp": 65.47259141453776,
+                        "temp_std": 4.358426748708521,
+                        "pct_time_within_band": 49.6,
+                        "overheat_steps": 35,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_3": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.13594773132077675,
+                        "pumpfan_energy_kwh": 0.010947731320776755,
+                        "total_co2_kg": 0.14954250445285444,
+                        "pumpfan_co2_kg": 0.012042504452854432,
+                        "avg_temp": 58.811469838875034,
+                        "max_temp": 74.88708334167798,
+                        "temp_std": 5.250547724180729,
+                        "pct_time_within_band": 51.4,
+                        "overheat_steps": 123,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.06614467923308752,
+                        "pumpfan_energy_kwh": 0.003644679233087525,
+                        "total_co2_kg": 0.07275914715639628,
+                        "pumpfan_co2_kg": 0.004009147156396278,
+                        "avg_temp": 57.44590784664823,
+                        "max_temp": 65.43348193316126,
+                        "temp_std": 4.425802680508281,
+                        "pct_time_within_band": 47.8,
+                        "overheat_steps": 33,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_4": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.1351191427221345,
+                        "pumpfan_energy_kwh": 0.01011914272213448,
+                        "total_co2_kg": 0.14863105699434795,
+                        "pumpfan_co2_kg": 0.011131056994347929,
+                        "avg_temp": 58.94798481166844,
+                        "max_temp": 74.51208334167798,
+                        "temp_std": 4.9140476650836025,
+                        "pct_time_within_band": 53.2,
+                        "overheat_steps": 126,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.066518853361014,
+                        "pumpfan_energy_kwh": 0.004018853361013999,
+                        "total_co2_kg": 0.0731707386971154,
+                        "pumpfan_co2_kg": 0.0044207386971154,
+                        "avg_temp": 57.66014090665985,
+                        "max_temp": 65.34495103079334,
+                        "temp_std": 4.43533307519704,
+                        "pct_time_within_band": 50.0,
+                        "overheat_steps": 30,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                }
+            },
+            "full_mean": {
+                "total_energy_kwh": 0.1345415236380653,
+                "pumpfan_energy_kwh": 0.009541523638065274,
+                "total_co2_kg": 0.14799567600187183,
+                "pumpfan_co2_kg": 0.0104956760018718,
+                "avg_temp": 58.973937164219855,
+                "max_temp": 74.66208334167797,
+                "temp_std": 5.006730833567235,
+                "pct_time_within_band": 54.120000000000005,
+                "overheat_steps": 126.6,
+                "terminated_early": 0.0,
+                "steps_completed": 1000.0
+            },
+            "ss_mean": {
+                "total_energy_kwh": 0.06657374819501187,
+                "pumpfan_energy_kwh": 0.004073748195011868,
+                "total_co2_kg": 0.07323112301451307,
+                "pumpfan_co2_kg": 0.004481123014513056,
+                "avg_temp": 58.129940129125146,
+                "max_temp": 65.36933821342299,
+                "temp_std": 4.502399337519614,
+                "pct_time_within_band": 52.2,
+                "overheat_steps": 39.2,
+                "steps_completed": 500.0
+            },
+            "all_sanity_passed": true
+        },
+        "PPO": {
+            "scenarios": {
+                "seed_0": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.1336530528258098,
+                        "pumpfan_energy_kwh": 0.00865305282580979,
+                        "total_co2_kg": 0.14701835810839078,
+                        "pumpfan_co2_kg": 0.00951835810839077,
+                        "avg_temp": 62.287382688183556,
+                        "max_temp": 74.7208662678798,
+                        "temp_std": 1.8614307532436474,
+                        "pct_time_within_band": 86.3,
+                        "overheat_steps": 137,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.06752057618981012,
+                        "pumpfan_energy_kwh": 0.0050205761898101196,
+                        "total_co2_kg": 0.07427263380879114,
+                        "pumpfan_co2_kg": 0.005522633808791132,
+                        "avg_temp": 61.575328084956524,
+                        "max_temp": 62.48146375847712,
+                        "temp_std": 0.26972489747071127,
+                        "pct_time_within_band": 100.0,
+                        "overheat_steps": 0,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_1": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.13283300639752166,
+                        "pumpfan_energy_kwh": 0.007833006397521656,
+                        "total_co2_kg": 0.14611630703727382,
+                        "pumpfan_co2_kg": 0.008616307037273823,
+                        "avg_temp": 62.27648040025657,
+                        "max_temp": 74.7208662678798,
+                        "temp_std": 1.8948134434522106,
+                        "pct_time_within_band": 86.3,
+                        "overheat_steps": 137,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.06631094229455835,
+                        "pumpfan_energy_kwh": 0.003810942294558343,
+                        "total_co2_kg": 0.07294203652401418,
+                        "pumpfan_co2_kg": 0.004192036524014177,
+                        "avg_temp": 61.45442082815809,
+                        "max_temp": 62.389946124910566,
+                        "temp_std": 0.23548232141427874,
+                        "pct_time_within_band": 100.0,
+                        "overheat_steps": 0,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_2": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.1341033509005172,
+                        "pumpfan_energy_kwh": 0.009103350900517186,
+                        "total_co2_kg": 0.1475136859905689,
+                        "pumpfan_co2_kg": 0.010013685990568906,
+                        "avg_temp": 62.030706937591724,
+                        "max_temp": 75.0958662678798,
+                        "temp_std": 1.8306380265634992,
+                        "pct_time_within_band": 95.3,
+                        "overheat_steps": 47,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.06547659225922355,
+                        "pumpfan_energy_kwh": 0.002976592259223541,
+                        "total_co2_kg": 0.07202425148514591,
+                        "pumpfan_co2_kg": 0.0032742514851458954,
+                        "avg_temp": 61.50870070548157,
+                        "max_temp": 62.47886938052949,
+                        "temp_std": 0.22963386930988272,
+                        "pct_time_within_band": 100.0,
+                        "overheat_steps": 0,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_3": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.13506307265458137,
+                        "pumpfan_energy_kwh": 0.010063072654581357,
+                        "total_co2_kg": 0.14856937992003952,
+                        "pumpfan_co2_kg": 0.011069379920039493,
+                        "avg_temp": 61.95405750149817,
+                        "max_temp": 75.0958662678798,
+                        "temp_std": 1.8456033211386886,
+                        "pct_time_within_band": 95.3,
+                        "overheat_steps": 47,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.06568211443039824,
+                        "pumpfan_energy_kwh": 0.003182114430398245,
+                        "total_co2_kg": 0.07225032587343808,
+                        "pumpfan_co2_kg": 0.00350032587343807,
+                        "avg_temp": 61.46406329475839,
+                        "max_temp": 62.47183825011479,
+                        "temp_std": 0.24960591484360867,
+                        "pct_time_within_band": 100.0,
+                        "overheat_steps": 0,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                },
+                "seed_4": {
+                    "full_episode": {
+                        "total_energy_kwh": 0.13434608803064524,
+                        "pumpfan_energy_kwh": 0.009346088030645244,
+                        "total_co2_kg": 0.14778069683370978,
+                        "pumpfan_co2_kg": 0.010280696833709769,
+                        "avg_temp": 61.8518128318759,
+                        "max_temp": 74.7208662678798,
+                        "temp_std": 1.5402965934974335,
+                        "pct_time_within_band": 96.1,
+                        "overheat_steps": 39,
+                        "terminated_early": 0.0,
+                        "steps_completed": 1000
+                    },
+                    "steady_state": {
+                        "total_energy_kwh": 0.06593278737571888,
+                        "pumpfan_energy_kwh": 0.0034327873757188845,
+                        "total_co2_kg": 0.07252606611329078,
+                        "pumpfan_co2_kg": 0.0037760661132907733,
+                        "avg_temp": 61.46084054809074,
+                        "max_temp": 62.452828135893924,
+                        "temp_std": 0.24583621105780842,
+                        "pct_time_within_band": 100.0,
+                        "overheat_steps": 0,
+                        "steps_completed": 500
+                    },
+                    "sanity_passed": true
+                }
+            },
+            "full_mean": {
+                "total_energy_kwh": 0.13399971416181505,
+                "pumpfan_energy_kwh": 0.008999714161815046,
+                "total_co2_kg": 0.14739968557799657,
+                "pumpfan_co2_kg": 0.009899685577996552,
+                "avg_temp": 62.080088071881185,
+                "max_temp": 74.87086626787979,
+                "temp_std": 1.7945564275790957,
+                "pct_time_within_band": 91.85999999999999,
+                "overheat_steps": 81.4,
+                "terminated_early": 0.0,
+                "steps_completed": 1000.0
+            },
+            "ss_mean": {
+                "total_energy_kwh": 0.06618460250994182,
+                "pumpfan_energy_kwh": 0.003684602509941827,
+                "total_co2_kg": 0.07280306276093601,
+                "pumpfan_co2_kg": 0.00405306276093601,
+                "avg_temp": 61.49267069228906,
+                "max_temp": 62.45498912998518,
+                "temp_std": 0.24605664281925796,
+                "pct_time_within_band": 100.0,
+                "overheat_steps": 0.0,
+                "steps_completed": 500.0
+            },
+            "all_sanity_passed": true
+        }
+    }
+}

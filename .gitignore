@@ -1,0 +1,43 @@
+# Byte-compiled / caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+env/
+.venv*
+
+# IDE / OS
+.vscode/
+.idea/
+.kilo/
+.DS_Store
+Thumbs.db
+*.egg-info/
+dist/
+build/
+
+# Secrets / environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Personal / draft notes (see docs/AUDIT.md)
+academic_drafts.md
+
+# Models: keep only the deployed final model and its metadata JSON
+rl/models/*
+!rl/models/final_model.zip
+!rl/models/final_model_metadata.json
+
+# Logs: keep only the final-model training CSV and cited evaluation JSONs
+data/logs/*
+!data/logs/train_final_model.csv
+!data/logs/eval_india_cyclic.json
+!data/logs/eval_coal_cyclic.json
+!data/logs/eval_solar_cyclic.json
