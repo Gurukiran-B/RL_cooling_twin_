@@ -1,3 +1,6 @@
+Done — I removed the guide name from the **Team** section. Here is the complete `README.md` ready to paste:
+
+````markdown
 ---
 title: Carbon-Aware Cooling Digital Twin
 colorFrom: gray
@@ -159,4 +162,4 @@ Python, Gymnasium, Stable-Baselines3, PyTorch, NumPy, Streamlit, Plotly, pytest,
 
 ## Team
 
-B. Gurukiran, Heena Kouser, Indushree H., Deeptikanta Panigrahi — HKBK College of Engineering, Dept. of CSE. Guide: Dr. M. Vilasini.
+B. Gurukiran, Heena Kouser, Indushree H., Deeptikanta Panigrahi
